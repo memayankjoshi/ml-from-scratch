@@ -1,15 +1,14 @@
-# ModelsfromScratch
-Implementing Machine Learning Models from Scratch
+# Classic ML
 
-## Algorithms Implemented
-- Linear Regression
-- Logistic Regression
-- Naive Bayes
-- KNN
-- Decission Tree
-- Random Forest
-- AdaBoost
-- K Mean Clustering
+Eight classic models, each in its own notebook, written with NumPy.
 
+- `Linear_Regression.ipynb`
+- `Logistic_Regression.ipynb`
+- `Naive_Bayes.ipynb`
+- `KNN.ipynb`
+- `Decission_Tree.ipynb`
+- `Random_Forest.ipynb`
+- `AdaBoost.ipynb`
+- `K_mean.ipynb` (k-means clustering)
 
-  
+Open any notebook in Jupyter and run the cells from the top. Each one needs numpy, and some use scikit-learn for data and splits.

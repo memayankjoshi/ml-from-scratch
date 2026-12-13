@@ -1,14 +1,12 @@
-# Tokenizer: Building and Understanding Tokenizers  
+# Tokenizer
 
-## Day 1: Creating a Basic Tokenizer from Scratch in Python  
+How text becomes tokens, the first step in a GPT-style model. First a simple tokenizer, then byte-pair encoding (BPE).
 
-### Goals:  
-- Implement a simple tokenizer in Python  
-- Develop the core functions:  
-  - `encode()`: Convert text into tokens  
-  - `decode()`: Convert tokens back into text  
+## What's inside
 
-## Day 2: Using GPT2 tokenizer using libraries  
+- `Tokenizer.ipynb`: a simple tokenizer with `encode()` (text to tokens) and `decode()` (tokens back to text).
+- `Byte_Pair_Encoding.ipynb`: byte-pair encoding, run on `the-verdict.txt`.
 
-### Goals:  
-- See how BPE works in building LLMs like GPT
+## Run it
+
+Open the notebooks in Jupyter from this folder, so the text file path resolves.
