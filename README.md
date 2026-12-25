@@ -6,9 +6,9 @@ Machine learning models and small systems written from scratch, mostly in NumPy.
 
 | Folder | What it has |
 |---|---|
-| `classic-ml/` | Linear and logistic regression, naive Bayes, KNN, decision tree, random forest, AdaBoost, k-means |
+| `classic-ml/` | Linear and logistic regression, naive Bayes, KNN, decision tree, random forest, AdaBoost, k-means (with k-means++) |
 | `micrograd/` | A small autograd engine and a tiny neural net on top of it. Follows Andrej Karpathy's micrograd lecture. |
-| `tokenizer/` | A simple tokenizer and byte-pair encoding, run on `the-verdict.txt` |
+| `tokenizer/` | A simple word-level tokenizer and a byte-pair encoding (BPE) tokenizer with tests, both run on `the-verdict.txt` |
 
 ## Run it
 
