@@ -5,7 +5,9 @@ How text becomes tokens, the first step in a GPT-style model. First a simple tok
 ## What's inside
 
 - `Tokenizer.ipynb`: a simple tokenizer with `encode()` (text to tokens) and `decode()` (tokens back to text).
-- `Byte_Pair_Encoding.ipynb`: byte-pair encoding, run on `the-verdict.txt`.
+- `bpe.py`: byte-pair encoding written from scratch (train, encode, decode). Tests are in `test_bpe.py`.
+- `BPE_From_Scratch.ipynb`: trains it on `the-verdict.txt`.
+- `Byte_Pair_Encoding.ipynb`: the same idea using the `tiktoken` library.
 
 ## Run it
 
